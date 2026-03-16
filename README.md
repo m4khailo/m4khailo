@@ -1,3 +1,1 @@
-
-#### Note:
-This page will store my university and personal projects. (incomplete)
+![image info](./animate_gh.svg)
